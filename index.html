@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masha's Baltic Bread &amp; Butter | Artisan Catering in San Antonio, TX</title>
+  <meta name="description" content="Small-batch Baltic artisan breads, cultured compound butters, and warm hospitality catering across San Antonio and the Texas Hill Country.">
+  <style>
+    :root {
+      --bg: #FAF6EE;
+      --bg-alt: #F2EADB;
+      --surface: #FFFDF8;
+      --ink: #1E1B18;
+      --ink-muted: #574F46;
+      --pine: #1F352B;
+      --pine-deep: #15251E;
+      --rye: #6B4423;
+      --gold: #C89B3C;
+      --gold-soft: #E9D8B0;
+      --border: #E2D7C5;
+      --danger-bg: #FDF2EE;
+      --danger-border: #C96A4B;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(30, 27, 24, 0.06);
+      --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--pine); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--rye); }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+
+    /* Preview notice */
+    .preview-bar {
+      background: var(--pine-deep);
+      color: #F7F2E7;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    .preview-bar strong { color: var(--gold-soft); font-weight: 600; }
+
+    /* Photography */
+    .photo {
+      margin: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      background: var(--bg-alt);
+    }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hero-visual { display: grid; gap: 18px; }
+    .hero-photo { aspect-ratio: 3 / 2; }
+    .story-photos { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 14px; margin-bottom: 18px; }
+    .story-photos .photo { aspect-ratio: 4 / 5; }
+    .track-photo { aspect-ratio: 21 / 8; margin-bottom: 22px; }
+    .photo-credit { font-size: 0.82rem; color: #DCE3DD; margin-top: 8px; }
+    .photo-credit a { color: var(--gold-soft); }
+    /* unused legacy notice styles */
+    .draft-bar {
+      background: var(--pine-deep);
+      color: #F4EFE4;
+      font-size: 0.8rem;
+      text-align: center;
+      padding: 8px 14px;
+      letter-spacing: 0.02em;
+    }
+    .draft-bar strong { color: var(--gold-soft); font-weight: 600; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 246, 238, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--pine);
+      display: grid;
+      place-items: center;
+      border: 1.5px solid var(--gold);
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .brand-sub {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+    nav a:hover { color: var(--pine); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--pine);
+      color: #FFFDF8;
+      border-color: var(--pine);
+    }
+    .btn-primary:hover { background: var(--pine-deep); color: #FFFDF8; }
+    .btn-outline {
+      background: transparent;
+      color: var(--pine);
+      border-color: var(--pine);
+    }
+    .btn-outline:hover { background: var(--pine); color: #FFFDF8; }
+    .btn-gold {
+      background: var(--gold);
+      color: #1A1610;
+      border-color: var(--gold);
+    }
+    .btn-gold:hover { background: #B88B2E; color: #1A1610; }
+    .btn-sm { padding: 9px 16px; font-size: 0.86rem; }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 64px;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(200, 155, 60, 0.14), transparent 46%),
+        radial-gradient(circle at 12% 85%, rgba(31, 53, 43, 0.08), transparent 42%),
+        var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rye);
+      margin-bottom: 14px;
+    }
+    h1, h2, h3 {
+      font-family: var(--serif);
+      color: var(--ink);
+      margin: 0 0 14px;
+      line-height: 1.18;
+    }
+    h1 { font-size: clamp(2.1rem, 4.4vw, 3.35rem); font-weight: 700; }
+    h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 700; }
+    h3 { font-size: 1.25rem; font-weight: 700; }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      max-width: 56ch;
+      margin: 0 0 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+    .trust-strip span::before {
+      content: "✦ ";
+      color: var(--gold);
+    }
+
+    .hero-card {
+      background: var(--pine);
+      color: #F7F2E7;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card-label {
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .hero-card h2 {
+      color: #FFFDF8;
+      font-size: 1.55rem;
+      margin-bottom: 12px;
+    }
+    .hero-card p {
+      color: #DCE3DD;
+      font-size: 0.95rem;
+      margin: 0 0 18px;
+    }
+    .tasting-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid rgba(233, 216, 176, 0.22);
+    }
+    .tasting-list li {
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(233, 216, 176, 0.16);
+      font-size: 0.92rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .tasting-list li span:last-child {
+      color: var(--gold-soft);
+      font-style: italic;
+      text-align: right;
+    }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .section-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head {
+      max-width: 68ch;
+      margin-bottom: 34px;
+    }
+    .section-head p { color: var(--ink-muted); margin: 0; }
+
+    /* Story */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .story-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .pillar-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 16px;
+    }
+    .pillar-list li {
+      padding-left: 16px;
+      border-left: 3px solid var(--gold);
+    }
+    .pillar-list strong { display: block; color: var(--pine); margin-bottom: 2px; }
+    .pillar-list span { font-size: 0.93rem; color: var(--ink-muted); }
+
+    /* Packages */
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .pkg {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+    }
+    .pkg-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .pkg-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: var(--bg-alt);
+      color: var(--rye);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .pkg-meta {
+      font-size: 0.88rem;
+      color: var(--pine);
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+    .pkg p { font-size: 0.94rem; color: var(--ink-muted); margin: 0 0 14px; }
+    .pkg ul {
+      margin: 0 0 20px;
+      padding-left: 18px;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+    .pkg li { margin-bottom: 6px; }
+    .pricing-note {
+      margin-top: 20px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    /* Interactive Inquiry & Dietary Pre-Check */
+    .inquiry-layout {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .form-card, .preview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .full { grid-column: 1 / -1; }
+    label.field-label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid #CFC2AE;
+      background: #FFFDF9;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.95rem;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid rgba(31, 53, 43, 0.25);
+      border-color: var(--pine);
+    }
+    .range-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .range-row input[type="range"] { flex: 1; accent-color: var(--pine); }
+    .headcount-pill {
+      min-width: 96px;
+      text-align: center;
+      background: var(--pine);
+      color: #FFFDF8;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .hint {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      margin-top: 6px;
+    }
+
+    .check-group {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .check-item input { margin-top: 3px; accent-color: var(--pine); flex-shrink: 0; }
+
+    .allergy-alert {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: #5C2314;
+      font-size: 0.86rem;
+    }
+    .allergy-alert.show { display: block; }
+
+    .sms-box {
+      padding: 14px;
+      border-radius: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+    .sms-box label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .sms-box input { margin-top: 3px; accent-color: var(--pine); flex-shrink: 0; }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .preview-card h3 { margin-bottom: 8px; }
+    .preview-card pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      margin: 14px 0;
+      color: var(--ink);
+      max-height: 410px;
+      overflow-y: auto;
+    }
+    .status-msg {
+      font-size: 0.84rem;
+      color: var(--pine);
+      font-weight: 600;
+      min-height: 1.2em;
+      margin-top: 8px;
+    }
+
+    /* Service Area */
+    .area-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .area-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .area-card h3 { font-size: 1.1rem; color: var(--pine); margin-bottom: 8px; }
+    .area-card p { font-size: 0.9rem; color: var(--ink-muted); margin: 0; }
+
+    /* Legal Details & Footer */
+    footer {
+      background: var(--pine-deep);
+      color: #E7E1D3;
+      padding: 46px 0 84px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      margin-bottom: 24px;
+    }
+    footer h3 { color: #FFFDF8; font-size: 1.2rem; margin-bottom: 10px; }
+    footer p { color: #C9D2CB; font-size: 0.9rem; margin: 0 0 10px; }
+    footer a { color: var(--gold-soft); }
+
+    details.legal {
+      background: rgba(255, 253, 248, 0.06);
+      border: 1px solid rgba(233, 216, 176, 0.22);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    details.legal summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--gold-soft);
+    }
+    details.legal p {
+      margin: 10px 0 0;
+      font-size: 0.84rem;
+      color: #D7DFD8;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(233, 216, 176, 0.18);
+      padding-top: 18px;
+      font-size: 0.82rem;
+      color: #B6C2B9;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+
+    /* Plan A / Plan B Toggle & Food Truck Showcase */
+    .plan-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    .plan-tab {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .plan-tab[aria-selected="true"] {
+      background: var(--pine);
+      color: #FFFDF8;
+    }
+    .plan-panel[hidden] { display: none; }
+
+    .truck-banner {
+      background: var(--pine);
+      color: #F7F2E7;
+      border-radius: var(--radius);
+      padding: 26px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .truck-banner h3 { color: #FFFDF8; margin-bottom: 6px; font-size: 1.4rem; }
+    .truck-banner p { color: #DCE3DD; margin: 0; max-width: 58ch; font-size: 0.94rem; }
+
+    .schedule-card {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .sched-day {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sched-day strong {
+      display: block;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--rye);
+      margin-bottom: 4px;
+    }
+    .sched-day span {
+      display: block;
+      font-weight: 600;
+      color: var(--pine);
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+    .sched-day small { color: var(--ink-muted); font-size: 0.82rem; display: block; }
+
+    @media (max-width: 900px) {
+      .schedule-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .schedule-grid { grid-template-columns: 1fr; }
+      .plan-toggle { border-radius: 16px; width: 100%; }
+      .plan-tab { flex: 1; text-align: center; padding: 10px 12px; }
+    }
+
+
+    .cottage-notice {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-radius: 10px;
+      background: #FFF9EC;
+      border: 1.5px solid var(--gold);
+      color: var(--ink);
+      font-size: 0.88rem;
+    }
+    .cottage-notice strong { color: var(--rye); }
+
+    .waitlist-card {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .waitlist-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      align-items: start;
+      margin-top: 14px;
+    }
+    .waitlist-card pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.79rem;
+      line-height: 1.5;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      margin: 10px 0 0;
+      color: var(--ink);
+    }
+    @media (max-width: 900px) {
+      .waitlist-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Sticky Mobile CTA */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(21, 37, 30, 0.96);
+      border-top: 1px solid rgba(200, 155, 60, 0.45);
+      padding: 10px 14px;
+      gap: 10px;
+    }
+    .mobile-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 11px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .mobile-bar .m-primary { background: var(--gold); color: #1A1610; }
+    .mobile-bar .m-secondary { background: transparent; color: #FFFDF8; border: 1px solid rgba(255, 253, 248, 0.45); }
+
+    @media (max-width: 900px) {
+      .hero-grid, .story-grid, .package-grid, .inquiry-layout, .area-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      nav { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { padding: 38px 0 46px; }
+      section { padding: 46px 0; }
+    }
+    @media (max-width: 560px) {
+      .form-grid, .check-group { grid-template-columns: 1fr; }
+      .hero-card, .form-card, .preview-card, .pkg, .story-box { padding: 20px; }
+      .track-photo { aspect-ratio: 3 / 2; }
+      .preview-bar { font-size: 0.86rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    <strong>Preview for Masha's Baltic Bread &amp; Butter</strong> — 100% Customizable Before Launch · Sample menu copy &amp; pricing shown for your review
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9D8B0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V8"/>
+            <path d="M12 8C9.5 8 7.5 6.2 7.5 3.8c2.4 0 4.5 1.8 4.5 4.2Z"/>
+            <path d="M12 8c2.5 0 4.5-1.8 4.5-4.2-2.4 0-4.5 1.8-4.5 4.2Z"/>
+            <path d="M12 13c-2.8 0-5-1.8-5-4.3 2.7 0 5 1.9 5 4.3Z"/>
+            <path d="M12 13c2.8 0 5-1.8 5-4.3-2.7 0-5 1.9-5 4.3Z"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Masha's Baltic Bread &amp; Butter</span>
+          <span class="brand-sub">San Antonio &amp; Hill Country Catering</span>
+        </span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#story">Our Story</a>
+        <a href="#packages" data-open-plan="plan-a">Catering</a>
+        <a href="#packages" data-open-plan="plan-b">Food Truck</a>
+        <a href="#packages" data-open-plan="plan-c">Home Drops</a>
+        <a href="#service-area">Service Area</a>
+        <a href="#inquiry" class="btn btn-primary btn-sm">Plan Your Event</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Baltic Hospitality · San Antonio, TX</span>
+          <h1>Slow-fermented Baltic breads &amp; cultured butters, built for the table.</h1>
+          <p class="hero-lead">
+            From dark caraway rye and crusty country sourdough to whipped sea-salt, dill, and honey-cultured butters, Masha's Baltic Bread &amp; Butter brings old-world Northern European warmth to San Antonio and Texas Hill Country gatherings.
+          </p>
+          <div class="hero-actions">
+            <a href="#inquiry" class="btn btn-primary">Request a Quote</a>
+            <a href="#packages" class="btn btn-outline" data-open-plan="plan-a">Plan A: Catering</a>
+            <a href="#packages" class="btn btn-gold" data-open-plan="plan-b">Plan B: Food Truck</a>
+            <a href="#packages" class="btn btn-outline" data-open-plan="plan-c">Plan C: Home Drops</a>
+          </div>
+          <div class="trust-strip">
+            <span>Small-batch Baltic recipes</span>
+            <span>Cultured &amp; compound butters</span>
+            <span>San Antonio &amp; Hill Country delivery</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+        <figure class="photo hero-photo">
+          <img src="images/hero-rustic-bread-loaves.jpg" width="1800" height="1198" alt="Three rustic artisan bread loaves with seeds, styled with wheat stalks on a wooden table" fetchpriority="high" decoding="async">
+        </figure>
+        <aside class="hero-card" aria-label="Signature Baltic Table Highlights">
+          <span class="hero-card-label">Signature Table Pairings</span>
+          <h2>The Baltic Bread &amp; Butter Flight</h2>
+          <p>Baked fresh for your event date and paired with hand-cultured butters and seasonal savory accompaniments.</p>
+          <ul class="tasting-list">
+            <li><span>Dark Baltic Caraway Rye</span><span>48-hr ferment</span></li>
+            <li><span>Seeded Country Sourdough</span><span>crusty hearth boule</span></li>
+            <li><span>Whipped Cultured Sea-Salt Butter</span><span>flaky finish</span></li>
+            <li><span>Smoked Dill &amp; Roasted Garlic Butter</span><span>herb-folded</span></li>
+            <li><span>Wildflower Honey &amp; Amber Butter</span><span>sweet table finish</span></li>
+          </ul>
+        </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="container story-grid">
+        <div>
+          <span class="eyebrow">Our Craft &amp; Story</span>
+          <h2>Where Baltic tradition meets South Texas hospitality.</h2>
+          <p>
+            Across the Baltic coast, welcoming guests begins with a warm loaf of deeply flavorful bread and rich, cultured butter set right at the center of the table. Masha's Baltic Bread &amp; Butter LLC was founded in San Antonio to share that unhurried tradition with modern hosts, offices, and families.
+          </p>
+          <p>
+            Every catering spread is assembled to order—never sitting in cold storage—so guests break into fragrant crusts, vibrant herb butters, pickled seasonal accompaniments, and thoughtfully balanced savory pairings.
+          </p>
+        </div>
+        <div>
+        <div class="story-photos">
+          <figure class="photo">
+            <img src="images/story-dark-seeded-rye.jpg" width="1400" height="2098" alt="A dark seeded loaf of bread on a wooden board" loading="lazy" decoding="async">
+          </figure>
+          <figure class="photo">
+            <img src="images/story-cultured-butter.jpg" width="1400" height="933" alt="A small jar of golden butter with a spoon, surrounded by fresh flowers" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="story-box">
+          <h3>What Sets Every Spread Apart</h3>
+          <ul class="pillar-list">
+            <li>
+              <strong>Real Fermentation, Real Butter</strong>
+              <span>Long-fermented dark rye and country loaves paired with small-batch cultured butters folded with fresh herbs, roasted aromatics, and raw honey.</span>
+            </li>
+            <li>
+              <strong>Effortless Hosting Setup</strong>
+              <span>Delivered labeled, sliced or whole-loaf styled, and ready to serve—whether it's a 12-person executive briefing or an 80-guest celebration.</span>
+            </li>
+            <li>
+              <strong>Clear Dietary &amp; Allergen Communication</strong>
+              <span>Every inquiry includes an upfront headcount and allergen pre-check so hosts know exact ingredients before confirming their menu.</span>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Three Ways We Serve · Plan A, Plan B &amp; Plan C</span>
+          <h2>Catering, Food Truck &amp; Home Bake Drops</h2>
+          <p>Switch between <strong>Plan A (Catering Spreads)</strong>, <strong>Plan B (Food Truck)</strong>, and <strong>Plan C (Home-Based Texas Cottage Food Bake Drops)</strong> to explore menus, schedules, and pre-orders.</p>
+        </div>
+
+        <div class="plan-toggle" role="tablist" aria-label="Service track toggle">
+          <button type="button" class="plan-tab" id="tab-plan-a" role="tab" aria-selected="true" aria-controls="panel-plan-a">Plan A · Catering</button>
+          <button type="button" class="plan-tab" id="tab-plan-b" role="tab" aria-selected="false" aria-controls="panel-plan-b">Plan B · Food Truck</button>
+          <button type="button" class="plan-tab" id="tab-plan-c" role="tab" aria-selected="false" aria-controls="panel-plan-c">Plan C · Home Bake Drops</button>
+        </div>
+
+        <div id="panel-plan-a" class="plan-panel" role="tabpanel" aria-labelledby="tab-plan-a">
+        <figure class="photo track-photo">
+          <img src="images/plan-a-catering-spread.jpg" width="1800" height="1012" alt="A catered grazing table filled with appetizers, small bites, and shared plates for an event" loading="lazy" decoding="async">
+        </figure>
+        <div class="package-grid">
+          <article class="pkg">
+            <div>
+              <div class="pkg-top">
+                <h3>Artisan Tasting Boxes</h3>
+                <span class="pkg-tag">6–12 Guests</span>
+              </div>
+              <p class="pkg-meta">Sample Launch Range: $85 – $165 / box</p>
+              <p>Ideal for client gifting, boutique meetings, bridal mornings, and wine nights.</p>
+              <ul>
+                <li>2 sliced artisan Baltic loaves (dark rye &amp; country sourdough)</li>
+                <li>3 house cultured compound butters (sea salt, herb-dill, honey)</li>
+                <li>Seasonal accompaniments (pickled vegetables, jam, or smoked spread)</li>
+              </ul>
+            </div>
+            <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Artisan Tasting Boxes (6–12 guests)">Select Tasting Boxes</a>
+          </article>
+
+          <article class="pkg">
+            <div>
+              <div class="pkg-top">
+                <h3>Corporate &amp; Event Spreads</h3>
+                <span class="pkg-tag">15–100+ Guests</span>
+              </div>
+              <p class="pkg-meta">Sample Launch Range: $18 – $28 / guest</p>
+              <p>Designed for San Antonio office lunches, conferences, gallery openings, and team celebrations.</p>
+              <ul>
+                <li>Abundant Baltic bread &amp; butter grazing table with labeled cards</li>
+                <li>Savory open-faced Baltic tartines, cheeses, and cured or vegetarian pairings</li>
+                <li>Disposables, serving utensils, and punctual on-site drop-off setup</li>
+              </ul>
+            </div>
+            <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Corporate & Event Spreads (15–100+ guests)">Select Corporate Spread</a>
+          </article>
+
+          <article class="pkg">
+            <div>
+              <div class="pkg-top">
+                <h3>Private Dinners &amp; Celebrations</h3>
+                <span class="pkg-tag">10–60 Guests</span>
+              </div>
+              <p class="pkg-meta">Sample Launch Range: $26 – $42 / guest</p>
+              <p>Warm, abundant family-style bread, butter, and seasonal Baltic courses for anniversaries, showers, and Hill Country weekends.</p>
+              <ul>
+                <li>Custom centerpiece bread &amp; cultured butter board styled to your table</li>
+                <li>Multi-flavor savory &amp; sweet spreads plus seasonal Baltic sides</li>
+                <li>Tailored menu consultation with dietary notes confirmed in advance</li>
+              </ul>
+            </div>
+            <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Private Dinners & Celebrations (10–60 guests)">Select Private Dinner</a>
+          </article>
+
+          <article class="pkg">
+            <div>
+              <div class="pkg-top">
+                <h3>Seasonal Pre-Orders &amp; Holiday Drops</h3>
+                <span class="pkg-tag">Limited Batches</span>
+              </div>
+              <p class="pkg-meta">Sample Launch Range: $28 – $95 / order</p>
+              <p>Small-batch weekend drops and holiday tables featuring dark rye loaves, cultured butter trios, and gift-wrapped boxes.</p>
+              <ul>
+                <li>Reserve loaves and seasonal butter sets ahead of holiday weekends</li>
+                <li>Scheduled San Antonio pickup windows or local delivery options</li>
+                <li>Join the inquiry list below to request upcoming seasonal drop menus</li>
+              </ul>
+            </div>
+            <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Seasonal Pre-Orders & Holiday Drops">Select Seasonal Pre-Order</a>
+          </article>
+        </div>
+
+        </div>
+
+        <div id="panel-plan-b" class="plan-panel" role="tabpanel" aria-labelledby="tab-plan-b" hidden>
+          <figure class="photo track-photo">
+            <img src="images/plan-b-food-truck.jpg" width="1800" height="1200" alt="A food truck with outdoor picnic seating beneath shady trees" loading="lazy" decoding="async">
+          </figure>
+          <div class="truck-banner">
+            <div>
+              <span class="hero-card-label">Track 2 / Plan B · Mobile Kitchen Concept</span>
+              <h3>Masha's Baltic Bread &amp; Butter Food Truck</h3>
+              <p>Fast-service Baltic street food built around warm hearth rye, whipped cultured compound butters, and savory Northern European melts—rolling across San Antonio pop-ups, markets, breweries, and private events.</p>
+            </div>
+            <a href="#inquiry" class="btn btn-gold select-pkg" data-pkg="Book the Food Truck — Private Event / Pop-Up (30–200+ guests)">Book the Truck for Private Events</a>
+          </div>
+
+          <div class="package-grid">
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Warm Rye &amp; Cultured Butter Flights</h3>
+                  <span class="pkg-tag">Fast Service</span>
+                </div>
+                <p class="pkg-meta">Sample Street Price: $9 – $13</p>
+                <p>Thick-cut toasted dark Baltic caraway rye &amp; country sourdough served hot from the griddle with a trio of whipped cultured butters.</p>
+                <ul>
+                  <li>Flaky Sea-Salt Cultured Butter, Smoked Dill-Garlic, and Wildflower Honey</li>
+                  <li>Add pickled seasonal vegetables or smoked paprika spread</li>
+                </ul>
+              </div>
+              <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Book the Food Truck — Private Event / Pop-Up (30–200+ guests)">Inquire About Truck Menu</a>
+            </article>
+
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Open-Faced Baltic Tartines</h3>
+                  <span class="pkg-tag">Chef Signature</span>
+                </div>
+                <p class="pkg-meta">Sample Street Price: $11 – $15</p>
+                <p>Hearty Baltic-style open-faced sandwiches layered on dark rye with herb butter, cured or roasted proteins, and crisp pickles.</p>
+                <ul>
+                  <li>Smoked Salmon, Dill Butter &amp; Pickled Red Onion on Dark Rye</li>
+                  <li>Roasted Mushroom, Herb-Garlic Butter &amp; Aged Cheese (Vegetarian)</li>
+                </ul>
+              </div>
+              <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Book the Food Truck — Private Event / Pop-Up (30–200+ guests)">Inquire About Truck Menu</a>
+            </article>
+
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Griddled Garlic-Dill Rye Melts</h3>
+                  <span class="pkg-tag">Hot Off the Flat-Top</span>
+                </div>
+                <p class="pkg-meta">Sample Street Price: $12 – $16</p>
+                <p>Crisp butter-griddled Baltic rye sandwiches with melted savory cheeses, caramelized onions, and house mustard or pickles.</p>
+                <ul>
+                  <li>Built for 3–5 minute window speed at busy lunch &amp; brewery stops</li>
+                  <li>Optional cup of warm seasonal soup for Hill Country evenings</li>
+                </ul>
+              </div>
+              <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Book the Food Truck — Private Event / Pop-Up (30–200+ guests)">Inquire About Truck Menu</a>
+            </article>
+
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Sweet Honey-Amber Butter Toast &amp; Grab-and-Go Loaves</h3>
+                  <span class="pkg-tag">Sweet &amp; Take-Home</span>
+                </div>
+                <p class="pkg-meta">Sample Street Price: $7 – $18</p>
+                <p>Caramelized honey-butter brioche/sourdough toast plus limited whole loaves and cultured butter jars to bring home.</p>
+                <ul>
+                  <li>Paired with hot Baltic herbal tea or local San Antonio coffee</li>
+                  <li>Take-home butter trios &amp; rye loaves while daily batches last</li>
+                </ul>
+              </div>
+              <a href="#inquiry" class="btn btn-outline btn-sm select-pkg" data-pkg="Book the Food Truck — Private Event / Pop-Up (30–200+ guests)">Inquire About Truck Menu</a>
+            </article>
+          </div>
+
+          <div class="schedule-card" aria-label="Where to Find the Truck Weekly Schedule Preview">
+            <div class="pkg-top" style="margin-bottom:4px;">
+              <h3>Where to Find the Truck — Weekly Schedule Preview</h3>
+              <span class="pkg-tag">Sample Route</span>
+            </div>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Preview layout for live weekly stops across San Antonio &amp; the Hill Country (exact locations &amp; hours confirmed upon launch/permitting).</p>
+            <div class="schedule-grid">
+              <div class="sched-day">
+                <strong>Thursday · Lunch</strong>
+                <span>Midtown / Pearl Corridor</span>
+                <small>11:00 AM – 2:30 PM · Office &amp; local lunch pop-up</small>
+              </div>
+              <div class="sched-day">
+                <strong>Friday · Evening</strong>
+                <span>Alamo Heights / Brewery</span>
+                <small>4:30 PM – 8:30 PM · Tartines, melts &amp; butter flights</small>
+              </div>
+              <div class="sched-day">
+                <strong>Saturday · Morning</strong>
+                <span>Boerne / Hill Country Market</span>
+                <small>9:00 AM – 2:00 PM · Fresh loaves, toast &amp; butter jars</small>
+              </div>
+              <div class="sched-day">
+                <strong>Sunday · Events</strong>
+                <span>Private &amp; Winery Bookings</span>
+                <small>Reserved for private celebrations, ranches &amp; festivals</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div id="panel-plan-c" class="plan-panel" role="tabpanel" aria-labelledby="tab-plan-c" hidden>
+          <figure class="photo track-photo">
+            <img src="images/plan-c-home-bake-basket.jpg" width="1800" height="1201" alt="Freshly baked artisan bread loaves arranged in a rustic woven basket" loading="lazy" decoding="async">
+          </figure>
+          <div class="truck-banner">
+            <div>
+              <span class="hero-card-label">Track 3 / Plan C · Home-Based Texas Cottage Food</span>
+              <h3>Weekly Baltic Sourdough &amp; Rye Home Bake Drops</h3>
+              <p>Small-batch, shelf-stable Baltic artisan loaves baked fresh to order each week for San Antonio porch pickup and local farmers market pickup—zero commercial-kitchen overhead to start.</p>
+            </div>
+            <a href="#dropWaitlistForm" class="btn btn-gold">Join Weekly Drop Waitlist</a>
+          </div>
+
+          <div class="package-grid">
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Dark Baltic Caraway Rye Loaf</h3>
+                  <span class="pkg-tag">Weekly Drop</span>
+                </div>
+                <p class="pkg-meta">Sample Drop Price: $11 – $13 / loaf</p>
+                <p>48-hour slow-fermented dark rye crusted with toasted caraway seeds—deep, aromatic, and shelf-stable for days on the counter.</p>
+                <ul>
+                  <li>Baked fresh Friday morning for same-day pickup</li>
+                  <li>Contains wheat &amp; rye (clearly labeled per TX Cottage Food rules)</li>
+                </ul>
+              </div>
+              <a href="#dropWaitlistForm" class="btn btn-outline btn-sm">Reserve on Drop List</a>
+            </article>
+
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Seeded Country Sourdough Boule</h3>
+                  <span class="pkg-tag">Weekly Drop</span>
+                </div>
+                <p class="pkg-meta">Sample Drop Price: $10 – $12 / boule</p>
+                <p>Crisp golden hearth sourdough folded with toasted sunflower, flax, and sesame seeds for an open, chewy crumb.</p>
+                <ul>
+                  <li>Naturally leavened with house starter—zero commercial preservatives</li>
+                  <li>Ideal for weekend family tables and artisanal toast</li>
+                </ul>
+              </div>
+              <a href="#dropWaitlistForm" class="btn btn-outline btn-sm">Reserve on Drop List</a>
+            </article>
+
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Baltic Honey-Cardamom Knot Loaf</h3>
+                  <span class="pkg-tag">Weekend Special</span>
+                </div>
+                <p class="pkg-meta">Sample Drop Price: $12 – $14 / loaf</p>
+                <p>Soft braided sweet loaf brushed with local Texas wildflower honey and freshly ground green cardamom—built for Saturday coffee.</p>
+                <ul>
+                  <li>Shelf-stable non-TCS baked sweet bread (no refrigerated fillings)</li>
+                  <li>Limited small-batch bake each weekend drop</li>
+                </ul>
+              </div>
+              <a href="#dropWaitlistForm" class="btn btn-outline btn-sm">Reserve on Drop List</a>
+            </article>
+
+            <article class="pkg">
+              <div>
+                <div class="pkg-top">
+                  <h3>Crisp Baltic Rye Flatbread &amp; Pairing Box</h3>
+                  <span class="pkg-tag">Pantry Bundle</span>
+                </div>
+                <p class="pkg-meta">Sample Drop Price: $16 – $22 / bundle</p>
+                <p>Oven-toasted caraway rye crisps paired with dry Baltic herb-sea-salt seasoning blend (shelf-stable dry mix for butter at home).</p>
+                <ul>
+                  <li>100% shelf-stable cottage-food-eligible pantry items</li>
+                  <li><em>Note: Fresh refrigerated cultured butters are offered exclusively under permitted Plan A Catering / Plan B Food Truck tracks.</em></li>
+                </ul>
+              </div>
+              <a href="#dropWaitlistForm" class="btn btn-outline btn-sm">Reserve on Drop List</a>
+            </article>
+          </div>
+
+          <div class="schedule-card" aria-label="Porch Pickup and San Antonio Farmers Market Pickup Schedule">
+            <div class="pkg-top" style="margin-bottom:4px;">
+              <h3>Porch Pickup &amp; San Antonio Farmers Market Schedule</h3>
+              <span class="pkg-tag">Sample Weekly Cadence</span>
+            </div>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Direct-to-consumer local pickup across San Antonio (exact porch pickup address is sent only to confirmed pre-order customers).</p>
+            <div class="schedule-grid">
+              <div class="sched-day">
+                <strong>Wednesday · 6 PM</strong>
+                <span>Pre-Order Cutoff</span>
+                <small>Weekly loaf counts lock so every starter &amp; dough batch ferments 48 hours</small>
+              </div>
+              <div class="sched-day">
+                <strong>Friday · 3 – 6 PM</strong>
+                <span>San Antonio Porch Pickup</span>
+                <small>Contactless covered pickup window (address emailed upon confirmation)</small>
+              </div>
+              <div class="sched-day">
+                <strong>Saturday · 9 AM – 1 PM</strong>
+                <span>San Antonio Farmers Market</span>
+                <small>Pre-order pickup + limited walk-up loaves (Pearl / Alamo Heights / local market)</small>
+              </div>
+              <div class="sched-day">
+                <strong>Sunday · By Notice</strong>
+                <span>Holiday &amp; Special Bakes</span>
+                <small>Occasional seasonal drops announced first to waitlist members</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="cottage-notice" role="note" aria-label="Texas Cottage Food Disclosure Notice">
+            <strong>Texas Cottage Food Disclosure Notice:</strong> "This food is made in a home kitchen and is not inspected by the Department of State Health Services or a local health department." All Plan C Home Bake Drop items are non-time/temperature-controlled (shelf-stable) baked goods sold directly to consumers in Texas only (no wholesale or interstate shipping) and labeled with complete ingredients and major food allergens per Texas Cottage Food Law.
+          </div>
+
+          <div class="waitlist-card">
+            <h3>Weekly Home Bake Drop Pre-Order Waitlist</h3>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Reserve your spot for upcoming San Antonio loaf drops. Your details stay in your browser until you copy them or send them by email.</p>
+            <div class="waitlist-grid">
+              <form id="dropWaitlistForm" novalidate>
+                <div class="form-grid">
+                  <div>
+                    <label class="field-label" for="dropName">Your Name *</label>
+                    <input type="text" id="dropName" placeholder="Full name" required>
+                  </div>
+                  <div>
+                    <label class="field-label" for="dropEmail">Email Address *</label>
+                    <input type="email" id="dropEmail" placeholder="you@example.com" required>
+                  </div>
+                  <div>
+                    <label class="field-label" for="dropPhone">Mobile Phone (optional)</label>
+                    <input type="tel" id="dropPhone" placeholder="(210) 555-0199">
+                  </div>
+                  <div>
+                    <label class="field-label" for="dropPickup">Preferred Pickup</label>
+                    <select id="dropPickup">
+                      <option value="Friday Afternoon — San Antonio Porch Pickup">Friday — San Antonio Porch Pickup</option>
+                      <option value="Saturday Morning — San Antonio Farmers Market">Saturday — San Antonio Farmers Market</option>
+                      <option value="Either Porch or Farmers Market">Either Porch or Farmers Market</option>
+                    </select>
+                  </div>
+                  <div class="full">
+                    <span class="field-label">Loaves You're Interested In</span>
+                    <div class="check-group">
+                      <label class="check-item"><input type="checkbox" name="dropLoaf" value="Dark Baltic Caraway Rye Loaf" checked><span>Dark Baltic Caraway Rye</span></label>
+                      <label class="check-item"><input type="checkbox" name="dropLoaf" value="Seeded Country Sourdough Boule"><span>Seeded Country Sourdough</span></label>
+                      <label class="check-item"><input type="checkbox" name="dropLoaf" value="Baltic Honey-Cardamom Knot Loaf"><span>Honey-Cardamom Knot Loaf</span></label>
+                      <label class="check-item"><input type="checkbox" name="dropLoaf" value="Crisp Rye Flatbread & Seasoning Box"><span>Rye Flatbread &amp; Seasoning Box</span></label>
+                    </div>
+                  </div>
+                  <div class="full sms-box">
+                    <label>
+                      <input type="checkbox" id="dropSmsOptIn">
+                      <span><strong>Optional Weekly Drop SMS Alert:</strong> Text me when weekly San Antonio bake drop pre-orders open. Msg frequency ~1–2/wk. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out, <strong>HELP</strong> for help. Consent is not required to order.</span>
+                    </label>
+                  </div>
+                  <div class="full form-actions">
+                    <button type="submit" class="btn btn-primary btn-sm">Preview Waitlist Entry</button>
+                    <button type="button" id="dropCopyBtn" class="btn btn-outline btn-sm">Copy</button>
+                    <a id="dropMailtoBtn" href="#dropWaitlistForm" class="btn btn-gold btn-sm">Email Waitlist</a>
+                  </div>
+                  <div class="full status-msg" id="dropStatusMsg" aria-live="polite"></div>
+                </div>
+              </form>
+              <div>
+                <span class="field-label">Live Drop Waitlist Preview</span>
+                <pre id="dropSummaryPreview"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="pricing-note">* Sample launch pricing ranges and sample weekly truck stops are shown for your review and will be finalized together before launch.</p>
+      </div>
+    </section>
+
+    <section id="inquiry">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Catering Inquiry &amp; Pre-Check</span>
+          <h2>Tell us about your table</h2>
+          <p>Share your date, headcount, and dietary notes below to generate a complete catering brief immediately—no back-and-forth phone tag required.</p>
+        </div>
+
+        <div class="inquiry-layout">
+          <form id="cateringForm" class="form-card" novalidate>
+            <div class="form-grid">
+              <div class="full">
+                <label class="field-label" for="pkgSelect">Catering Package</label>
+                <select id="pkgSelect" name="package">
+                  <option value="Artisan Tasting Boxes (6–12 guests)">Artisan Tasting Boxes (6–12 guests)</option>
+                  <option value="Corporate & Event Spreads (15–100+ guests)" selected>Corporate &amp; Event Spreads (15–100+ guests)</option>
+                  <option value="Private Dinners & Celebrations (10–60 guests)">Private Dinners &amp; Celebrations (10–60 guests)</option>
+                  <option value="Seasonal Pre-Orders & Holiday Drops">Seasonal Pre-Orders &amp; Holiday Drops</option>
+                  <option value="Book the Food Truck — Private Event / Pop-Up (30–200+ guests)">Plan B: Book the Food Truck — Private Event / Pop-Up (30–200+ guests)</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="field-label" for="eventDate">Target Event Date</label>
+                <input type="date" id="eventDate" name="eventDate">
+              </div>
+
+              <div>
+                <label class="field-label" for="serviceArea">Event Location</label>
+                <select id="serviceArea" name="serviceArea">
+                  <option value="San Antonio Metro">San Antonio Metro</option>
+                  <option value="Boerne / Fair Oaks Ranch">Boerne / Fair Oaks Ranch</option>
+                  <option value="New Braunfels / Gruene">New Braunfels / Gruene</option>
+                  <option value="Kerrville / Ingram">Kerrville / Ingram</option>
+                  <option value="Fredericksburg / Wine Trail">Fredericksburg / Wine Trail</option>
+                  <option value="Bandera / Comfort / Hill Country">Bandera / Comfort / Hill Country</option>
+                </select>
+              </div>
+
+              <div class="full">
+                <label class="field-label" for="headcount">Estimated Headcount</label>
+                <div class="range-row">
+                  <input type="range" id="headcount" name="headcount" min="6" max="150" step="2" value="24">
+                  <span class="headcount-pill" id="headcountOut">24 guests</span>
+                </div>
+                <div class="hint" id="portionHint">Suggested scale: 2–3 artisan loaves + 3 cultured butter pairings (48–72 hr lead time recommended).</div>
+              </div>
+
+              <div class="full">
+                <span class="field-label">Dietary &amp; Allergen Pre-Check (select all that apply)</span>
+                <div class="check-group">
+                  <label class="check-item"><input type="checkbox" name="dietary" value="Wheat / Gluten Sensitivity"><span>Wheat / Gluten Sensitivity</span></label>
+                  <label class="check-item"><input type="checkbox" name="dietary" value="Dairy-Free / Non-Butter Options"><span>Dairy-Free Options Needed</span></label>
+                  <label class="check-item"><input type="checkbox" name="dietary" value="Tree Nuts / Seeds Avoidance"><span>Tree Nuts / Seeds Avoidance</span></label>
+                  <label class="check-item"><input type="checkbox" name="dietary" value="Vegetarian Spread"><span>Vegetarian Spread</span></label>
+                  <label class="check-item"><input type="checkbox" name="dietary" value="Vegan Accompaniments"><span>Vegan Accompaniments</span></label>
+                  <label class="check-item"><input type="checkbox" id="severeFlag" name="dietary" value="Severe / Anaphylactic Allergy"><span>Severe / Anaphylactic Allergy</span></label>
+                </div>
+                <div id="allergyAlert" class="allergy-alert" role="status">
+                  <strong>Kitchen Cross-Contact Notice:</strong> Our artisan bakery regularly works with wheat, rye, dairy (cultured butter), eggs, and seeds. Please list exact severe allergens in the notes below so Masha can confirm directly whether safe accommodations are available before booking.
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="hostName">Your Name *</label>
+                <input type="text" id="hostName" name="hostName" placeholder="Full name" required>
+              </div>
+
+              <div>
+                <label class="field-label" for="hostEmail">Email Address *</label>
+                <input type="email" id="hostEmail" name="hostEmail" placeholder="you@example.com" required>
+              </div>
+
+              <div>
+                <label class="field-label" for="hostPhone">Mobile Phone (optional)</label>
+                <input type="tel" id="hostPhone" name="hostPhone" placeholder="(210) 555-0199">
+              </div>
+
+              <div>
+                <label class="field-label" for="eventType">Occasion / Venue</label>
+                <input type="text" id="eventType" name="eventType" placeholder="Office lunch, wedding weekend, dinner">
+              </div>
+
+              <div class="full">
+                <label class="field-label" for="notes">Flavor Preferences or Allergy Details</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Share preferred breads, butter flavors, delivery window, or specific dietary notes..."></textarea>
+              </div>
+
+              <div class="full sms-box">
+                <label>
+                  <input type="checkbox" id="smsOptIn" name="smsOptIn">
+                  <span>
+                    <strong>Optional SMS Updates:</strong> I agree to receive conversational text messages from Masha's Baltic Bread &amp; Butter LLC regarding my catering inquiry, quote, or delivery timing. Message frequency varies. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help. Consent is not a condition of purchase. See <a href="#legal-terms">Privacy Policy &amp; SMS Terms</a>.
+                  </span>
+                </label>
+              </div>
+
+              <div class="full form-actions">
+                <button type="submit" class="btn btn-primary">Generate Inquiry Preview</button>
+                <button type="button" id="copyBtn" class="btn btn-outline">Copy Summary</button>
+                <a id="mailtoBtn" href="#inquiry" class="btn btn-gold">Open Email</a>
+              </div>
+              <div class="full status-msg" id="statusMsg" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <aside class="preview-card" aria-label="Live Inquiry Summary Preview">
+            <h3>Live Inquiry Brief</h3>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Updates live as you fill out the pre-check. Your details stay 100% in your browser until you copy them or send them by email.</p>
+            <pre id="summaryPreview"></pre>
+            <p style="font-size:0.8rem;color:var(--ink-muted);margin:0;">
+              <strong>Preview Note:</strong> The email address used for inquiries will be set to your chosen business email before launch.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="service-area" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Service Area &amp; Lead Times</span>
+          <h2>Serving San Antonio &amp; the Texas Hill Country</h2>
+          <p>Baked fresh in San Antonio and delivered across surrounding Hill Country communities for corporate, private, and winery events.</p>
+        </div>
+        <div class="area-grid">
+          <div class="area-card">
+            <h3>San Antonio Metro</h3>
+            <p>Downtown, Pearl, Alamo Heights, Stone Oak, La Cantera, and surrounding Bexar County venues &amp; offices.</p>
+          </div>
+          <div class="area-card">
+            <h3>I-10 &amp; Hill Country Corridor</h3>
+            <p>Boerne, Fair Oaks Ranch, Comfort, Kerrville, Ingram, and Bandera for ranch gatherings and weekend retreats.</p>
+          </div>
+          <div class="area-card">
+            <h3>New Braunfels &amp; Wine Trail</h3>
+            <p>New Braunfels, Gruene, Bulverde, and Fredericksburg tasting rooms and private celebrations (custom travel quote).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="legal-terms">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Masha's Baltic Bread &amp; Butter LLC</h3>
+          <p>Artisan Baltic breads, cultured compound butters, and small-batch food catering based in San Antonio, Texas.</p>
+          <p>All catering menus, lead times, and allergen accommodations are confirmed directly with the owner prior to booking.</p>
+        </div>
+        <div>
+          <details class="legal">
+            <summary>Privacy Policy (Preview)</summary>
+            <p>We collect only the contact, event, and dietary information you voluntarily submit to prepare your catering quote and coordinate delivery. We do not sell, rent, or share your personal information or mobile opt-in data with third parties for marketing purposes. You may request deletion of your inquiry details at any time by emailing our catering desk.</p>
+          </details>
+          <details class="legal">
+            <summary>SMS Terms &amp; Conditions (Preview)</summary>
+            <p>SMS updates are strictly optional and require your explicit opt-in. If you opt in, Masha's Baltic Bread &amp; Butter LLC may text you regarding your catering quote, menu confirmation, and delivery window. Message frequency varies per event. Msg &amp; data rates may apply. Reply STOP at any time to opt out or HELP for assistance. Mobile opt-in data is never shared with third parties or affiliates for marketing.</p>
+          </details>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Masha's Baltic Bread &amp; Butter LLC · San Antonio, TX</span>
+        <span>Preview for Masha's Baltic Bread &amp; Butter — 100% Customizable Before Launch</span>
+        <span class="photo-credit">Photos: Unsplash photographers Wesual Click, Diego Arenas de Rodrigo, Megumi Nachev, Alexandra Bellanger, Joao Vitor Marcilio &amp; Renee Hughes · <a href="PHOTO-LICENSES.md">Photo credits</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Quick Actions">
+    <a href="#packages" class="m-secondary">View Packages</a>
+    <a href="#inquiry" class="m-primary">Request Quote</a>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('cateringForm');
+      const pkgSelect = document.getElementById('pkgSelect');
+      const eventDate = document.getElementById('eventDate');
+      const serviceArea = document.getElementById('serviceArea');
+      const headcount = document.getElementById('headcount');
+      const headcountOut = document.getElementById('headcountOut');
+      const portionHint = document.getElementById('portionHint');
+      const severeFlag = document.getElementById('severeFlag');
+      const allergyAlert = document.getElementById('allergyAlert');
+      const hostName = document.getElementById('hostName');
+      const hostEmail = document.getElementById('hostEmail');
+      const hostPhone = document.getElementById('hostPhone');
+      const eventType = document.getElementById('eventType');
+      const notes = document.getElementById('notes');
+      const smsOptIn = document.getElementById('smsOptIn');
+      const summaryPreview = document.getElementById('summaryPreview');
+      const copyBtn = document.getElementById('copyBtn');
+      const mailtoBtn = document.getElementById('mailtoBtn');
+      const statusMsg = document.getElementById('statusMsg');
+
+      const planTabs = {
+        'plan-a': { tab: document.getElementById('tab-plan-a'), panel: document.getElementById('panel-plan-a') },
+        'plan-b': { tab: document.getElementById('tab-plan-b'), panel: document.getElementById('panel-plan-b') },
+        'plan-c': { tab: document.getElementById('tab-plan-c'), panel: document.getElementById('panel-plan-c') }
+      };
+
+      function setPlan(plan) {
+        Object.keys(planTabs).forEach(k => {
+          const active = k === plan;
+          planTabs[k].tab.setAttribute('aria-selected', String(active));
+          planTabs[k].panel.hidden = !active;
+        });
+      }
+      Object.keys(planTabs).forEach(k => {
+        planTabs[k].tab.addEventListener('click', () => setPlan(k));
+      });
+      document.querySelectorAll('[data-open-plan]').forEach(el => {
+        el.addEventListener('click', () => setPlan(el.getAttribute('data-open-plan')));
+      });
+
+      // Plan C Weekly Home Bake Drop Waitlist Form
+      const dropForm = document.getElementById('dropWaitlistForm');
+      const dropName = document.getElementById('dropName');
+      const dropEmail = document.getElementById('dropEmail');
+      const dropPhone = document.getElementById('dropPhone');
+      const dropPickup = document.getElementById('dropPickup');
+      const dropSmsOptIn = document.getElementById('dropSmsOptIn');
+      const dropSummaryPreview = document.getElementById('dropSummaryPreview');
+      const dropCopyBtn = document.getElementById('dropCopyBtn');
+      const dropMailtoBtn = document.getElementById('dropMailtoBtn');
+      const dropStatusMsg = document.getElementById('dropStatusMsg');
+
+      function buildDropSummary() {
+        const loaves = Array.from(dropForm.querySelectorAll('input[name="dropLoaf"]:checked')).map(el => el.value);
+        const lines = [
+          "WEEKLY HOME BAKE DROP WAITLIST (TX Cottage Food)",
+          "Masha's Baltic Bread & Butter LLC — San Antonio, TX",
+          "--------------------------------------------------",
+          "Name:     " + (dropName.value.trim() || "[Enter name]"),
+          "Email:    " + (dropEmail.value.trim() || "[Enter email]"),
+          "Phone:    " + (dropPhone.value.trim() || "Not provided"),
+          "Pickup:   " + dropPickup.value,
+          "Loaves:   " + (loaves.length ? loaves.join(', ') : "None selected"),
+          "SMS Drop Alerts: " + (dropSmsOptIn.checked ? "YES (explicitly checked)" : "NO (unchecked)")
+        ];
+        const txt = lines.join('\n');
+        dropSummaryPreview.textContent = txt;
+        dropMailtoBtn.href = "mailto:catering@balticbreadandbutter.com?subject=" +
+          encodeURIComponent("Weekly Home Bake Drop Waitlist — San Antonio") +
+          "&body=" + encodeURIComponent(txt);
+        return txt;
+      }
+      dropForm.addEventListener('input', buildDropSummary);
+      dropForm.addEventListener('change', buildDropSummary);
+      dropForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        buildDropSummary();
+        if (!dropName.value.trim() || !dropEmail.value.trim()) {
+          dropStatusMsg.textContent = 'Please add your name and email address to finalize your waitlist entry.';
+          return;
+        }
+        dropStatusMsg.textContent = 'Waitlist preview ready! Click Copy or Email Waitlist.';
+      });
+      dropCopyBtn.addEventListener('click', async () => {
+        const txt = buildDropSummary();
+        try {
+          await navigator.clipboard.writeText(txt);
+          dropStatusMsg.textContent = 'Waitlist entry copied to clipboard.';
+        } catch {
+          dropStatusMsg.textContent = 'Waitlist preview ready — copy directly from the box.';
+        }
+      });
+      buildDropSummary();
+
+      function updateHeadcountHint(n) {
+        headcountOut.textContent = n + ' guests';
+        if (pkgSelect.value.includes('Food Truck')) {
+          portionHint.textContent = 'Food Truck Private Booking: flat parking clearance + 14+ days lead time recommended (menu tailored for fast window service).';
+        } else if (n <= 12) {
+          portionHint.textContent = 'Suggested scale: 1–2 Tasting Boxes (48 hr lead time recommended).';
+        } else if (n <= 40) {
+          portionHint.textContent = 'Suggested scale: Medium Baltic Bread & Butter Grazing Spread (3–5 days lead time recommended).';
+        } else if (n <= 80) {
+          portionHint.textContent = 'Suggested scale: Full Event Table Spread with multiple rye/sourdough flights (7–10 days lead time recommended).';
+        } else {
+          portionHint.textContent = 'Suggested scale: Large-Format Banquet / Corporate Spread (14+ days lead time recommended).';
+        }
+      }
+
+      function getDietaryList() {
+        return Array.from(form.querySelectorAll('input[name="dietary"]:checked')).map(el => el.value);
+      }
+
+      function buildSummary() {
+        const n = Number(headcount.value);
+        updateHeadcountHint(n);
+        const dietary = getDietaryList();
+        const needsAlert = severeFlag.checked || dietary.some(d => /Gluten|Dairy|Nuts/i.test(d));
+        allergyAlert.classList.toggle('show', needsAlert);
+
+        const lines = [
+          "CATERING INQUIRY — Masha's Baltic Bread & Butter LLC",
+          "--------------------------------------------------",
+          "Package:      " + pkgSelect.value,
+          "Event Date:   " + (eventDate.value || "Flexible / TBD"),
+          "Headcount:    " + n + " guests",
+          "Location:     " + serviceArea.value,
+          "Occasion:     " + (eventType.value.trim() || "Not specified"),
+          "Dietary/Allergens: " + (dietary.length ? dietary.join(', ') : "None flagged"),
+          "--------------------------------------------------",
+          "Host Name:    " + (hostName.value.trim() || "[Enter name]"),
+          "Email:        " + (hostEmail.value.trim() || "[Enter email]"),
+          "Phone:        " + (hostPhone.value.trim() || "Not provided"),
+          "SMS Opt-In:   " + (smsOptIn.checked ? "YES (explicitly checked)" : "NO (unchecked)"),
+          "Notes:        " + (notes.value.trim() || "None")
+        ];
+        const text = lines.join('\n');
+        summaryPreview.textContent = text;
+
+        const subject = encodeURIComponent("Catering Inquiry (" + n + " guests) — " + pkgSelect.value);
+        const body = encodeURIComponent(text);
+        mailtoBtn.href = "mailto:catering@balticbreadandbutter.com?subject=" + subject + "&body=" + body;
+        return text;
+      }
+
+      document.querySelectorAll('.select-pkg').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-pkg');
+          if (val) pkgSelect.value = val;
+          buildSummary();
+        });
+      });
+
+      form.addEventListener('input', buildSummary);
+      form.addEventListener('change', buildSummary);
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        buildSummary();
+        if (!hostName.value.trim() || !hostEmail.value.trim()) {
+          statusMsg.textContent = 'Please add your name and email address to finalize the inquiry summary.';
+          return;
+        }
+        statusMsg.textContent = 'Inquiry brief updated! Use "Copy Summary" or "Open Email" to send.';
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        const text = buildSummary();
+        try {
+          await navigator.clipboard.writeText(text);
+          statusMsg.textContent = 'Inquiry summary copied to clipboard.';
+        } catch {
+          statusMsg.textContent = 'Summary ready in the preview box — select and copy from there.';
+        }
+      });
+
+      buildSummary();
+    })();
+  </script>
+</body>
+</html>
